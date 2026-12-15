@@ -3,16 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="KEN專業網羽球穿線工作室位於林口，使用頂級 Wilson Baiardo 穿線機，提供 Solinco、Babolat、Yonex 等多款專業線材。網羽球急件穿線服務，專業電子穿線技術。網球陪打服務">
-  <meta name="keywords" content="林口穿線, 網球穿線, 羽球穿線, Wilson Baiardo, 林口網球, 網球線推薦,林口網球陪打">
-  <title>KEN 專業網羽球穿線 | 林口頂級 Wilson Baiardo 電子穿線服務</title>
+  <meta name="description" content="KEN專業網羽球穿線工作室位於新北林口，配備大滿貫指定 Wilson Baiardo 電子穿線機，提供 Solinco、Babolat、Yonex 等多款網球線與羽球線穿線、急件穿線及林口網球陪打服務。">
+  <meta name="keywords" content="林口網球穿線, 林口穿線, 林口羽球穿線, Wilson Baiardo, 林口網球, 網球線推薦, 林口網球陪打">
+  <title>KEN 專業網羽球穿線 | 林口網球穿線・羽球穿線・Wilson Baiardo 電子穿線服務</title>
+  <link rel="canonical" href="https://yuting0832.github.io/" />
+
+  <!-- 在地商家結構化資料 (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "KEN 專業網羽球穿線",
+    "description": "位於新北林口的專業網羽球穿線工作室，配備大滿貫指定 Wilson Baiardo 電子穿線機，提供多款網球線、羽球線穿線、急件服務及大專選手網球陪打。",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "湖南里文化二路一段456-588號 (台北藝術家社區)",
+      "addressLocality": "林口區",
+      "addressRegion": "新北市",
+      "postalCode": "244",
+      "addressCountry": "TW"
+    },
+    "telephone": "+886-910-323-450",
+    "url": "https://yuting0832.github.io/",
+    "priceRange": "$$"
+  }
+  </script>
 
   <style>
     :root {
       --primary-color: #2E8B57; /* 森林綠 */
       --accent-color: #e74c3c; /* 警告/價格紅 */
       --dark-green: #1e5a38;
-      --accent-color: #e74c3c;
       --bg-color: #f4f7f6;
       --tag-spin: #f39c12;
       --tag-control: #3498db;
@@ -21,15 +42,15 @@
       --tag-badminton: #e67e22;
     }
     
-   body { 
+    body { 
       font-family: "Microsoft JhengHei", sans-serif; 
       margin: 0; 
       background: var(--bg-color); 
       color: #333; 
-      scroll-behavior: smooth; /* 讓點擊按鈕後平滑捲動 */
+      scroll-behavior: smooth;
     }
     
-    /* --- 頂部 Header 設計升級 --- */
+    /* --- 頂部 Header 設計 --- */
     header { 
       background: white;
       padding: 60px 20px 40px 20px; 
@@ -39,17 +60,24 @@
     header h1 { 
       margin: 0; 
       color: var(--primary-color); 
-      font-size: 2.8rem; 
-      letter-spacing: 3px; 
+      font-size: 2.5rem; 
+      letter-spacing: 2px; 
       font-weight: 900; 
+    }
+    .header-subtitle {
+      display: block;
+      font-size: 1.35rem;
+      margin-top: 8px;
+      color: #2c3e50;
+      font-weight: 700;
+      letter-spacing: 1px;
     }
     .header-tags { 
       margin-top: 15px; 
       font-weight: bold; 
-      color: #777; 
-      font-size: 1.1rem; 
+      color: #666; 
+      font-size: 1.05rem; 
     }
-    .header-tags span { margin: 0 10px; }
 
     /* 200px 裝飾分割線 */
     .title-divider {
@@ -59,6 +87,7 @@
       margin: 25px auto;
       border-radius: 2px;
     }
+
     /* 導航按鈕：綠框白底 */
     .nav-buttons { margin-top: 25px; }
     .nav-btn {
@@ -97,7 +126,7 @@
     .price { color: var(--accent-color); font-size: 1.3rem; font-weight: bold; margin-top: 10px; }
     .price::before { content: "NT$ "; font-size: 0.9rem; }
 
-    /* 穿線機區塊樣式 (置底用) */
+    /* 穿線機區塊樣式 */
     .machine-section {
       max-width: 1000px; margin: 60px auto; background: #fff;
       padding: 40px; border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.05);
@@ -117,15 +146,20 @@
     .modal-content { background-color: white; padding: 30px; border-radius: 15px; max-width: 500px; width: 90%; position: relative; line-height: 1.6; }
     .close-btn { position: absolute; right: 20px; top: 15px; font-size: 24px; cursor: pointer; color: #888; }
     
-    /* 價目表 */
+    /* 價目表與 FAQ 區塊 */
     .price-table-section { max-width: 800px; margin: 40px auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
     .price-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
     .price-table th, .price-table td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
     .price-table th { background-color: var(--primary-color); color: white; }
     .price-tag { color: var(--accent-color); font-weight: bold; }
 
-  /* 聯絡資訊區塊 */
-    .contact-info { text-align: center; padding: 100px 20px; background: #fff; }
+    .faq-item { border-bottom: 1px solid #eee; padding: 16px 0; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-item h3 { margin: 0 0 8px 0; color: var(--dark-green); font-size: 1.1rem; }
+    .faq-item p { margin: 0; color: #555; line-height: 1.65; font-size: 0.95rem; }
+
+    /* 聯絡資訊區塊 */
+    .contact-info { text-align: center; padding: 80px 20px; background: #fff; }
     
     footer { text-align: center; padding: 30px; color: #888; background: #eee; }
   </style>
@@ -133,8 +167,11 @@
 <body>
 
 <header>
-  <h1>KEN 專業網羽球穿線</h1>
-  <p>#林口穿線 #頂級 Wilson Baiardo 電子穿線服務</p>
+  <h1>
+    KEN 專業網羽球穿線
+    <span class="header-subtitle">林口網球穿線・林口羽球穿線工作室</span>
+  </h1>
+  <p class="header-tags">新北林口在地工作室 · 大滿貫指定 Wilson Baiardo 電子穿線服務</p>
   <div class="title-divider"></div>
   <div class="nav-buttons">
     <a href="#tennis-section" class="nav-btn">網球線材</a>
@@ -142,12 +179,13 @@
     <a href="#service-section" class="nav-btn">服務價目</a>
     <a href="#machine-intro" class="nav-btn">頂級設備</a>
     <a href="#sparring-section" class="nav-btn">網球陪打</a>
+    <a href="#faq-section" class="nav-btn">常見問題</a>
     <a href="#contact-section" class="nav-btn contact-btn">聯絡資訊</a>
   </div>
 </header>
 
 <p style="text-align: center; color: var(--accent-color); font-weight: bold; margin-top: 40px;">
-  💡 以下線材售價均已包含專業穿線工資
+  💡 以下線材售價均已包含專業電腦穿線工資（點擊線材卡片可查看詳細手感特性）
 </p>
 
 <section id="tennis-section">
@@ -156,43 +194,43 @@
   <div class="container">
     <div class="product" onclick="showDetail('Solinco Hyper-G', '招牌鮮綠色，四方形稜角設計提供了極佳咬球感，極致旋轉代表。')">
       <div class="badge spin">極致旋轉</div><div class="badge gauge">1.25mm</div>
-      <img src="hg.jpg"><h3>Solinco Hyper-G</h3><p class="price">450</p>
+      <img src="hg.jpg" alt="林口網球穿線 Solinco Hyper-G 網球線"><h3>Solinco Hyper-G</h3><p class="price">450</p>
     </div>
     <div class="product" onclick="showDetail('Babolat RPM Blast', 'Nadal 御用線材。八角形斷面加上特殊塗層，彈性回饋強。')">
       <div class="badge power">強力擊球旋轉</div><div class="badge gauge">1.25mm</div>
-      <img src="rpmb.jpg"><h3>Babolat RPM Blast</h3><p class="price">600</p>
+      <img src="rpmb.jpg" alt="林口網球穿線 Babolat RPM Blast 網球線"><h3>Babolat RPM Blast</h3><p class="price">600</p>
     </div>
-    <div class="product" onclick="showDetail('Head Lynx Tour', '多名球友使用，特色在於追求 高旋轉、優控制與耐用性的平衡表現。')">
+    <div class="product" onclick="showDetail('Head Lynx Tour', '多名球友使用，特色在於追求高旋轉、優控制與耐用性的平衡表現。')">
       <div class="badge spin">精準控制</div><div class="badge gauge">1.25mm</div>
-      <img src="hlt.jpg"><h3>Head Lynx Tour</h3><p class="price">500</p>
+      <img src="hlt.jpg" alt="林口網球穿線 Head Lynx Tour 網球線"><h3>Head Lynx Tour</h3><p class="price">500</p>
     </div>
     <div class="product" onclick="showDetail('Yonex Poly Tour Pro', '非常平衡的聚酯線。雖然是硬線但觸感偏柔和，控制力極佳。')">
       <div class="badge comfort">柔順手感</div><div class="badge gauge">1.25mm</div>
-      <img src="yptp.jpg"><h3>Yonex Poly Tour Pro</h3><p class="price">500</p>
+      <img src="yptp.jpg" alt="林口網球穿線 Yonex Poly Tour Pro 網球線"><h3>Yonex Poly Tour Pro</h3><p class="price">500</p>
     </div>
     <div class="product" onclick="showDetail('Solinco Confidential', '提供足夠上旋而不失威力，穩定咬球的便宜好選擇。')">
       <div class="badge spin">強力上旋</div><div class="badge gauge">1.25mm</div>
-      <img src="conf.jpg"><h3>Solinco Confidential</h3><p class="price">450</p>
+      <img src="conf.jpg" alt="林口網球穿線 Solinco Confidential 網球線"><h3>Solinco Confidential</h3><p class="price">450</p>
     </div>
     <div class="product" onclick="showDetail('Luxilon Alu POWER', '經典費德勒御用線材，提供高彈力，同時獲得扎實擊球手感。')">
       <div class="badge control">手感+控制</div><div class="badge gauge">1.25mm</div>
-      <img src="ap.jpg"><h3>Luxilon Alu POWER</h3><p class="price">650</p>
+      <img src="ap.jpg" alt="林口網球穿線 Luxilon Alu POWER 網球線"><h3>Luxilon Alu POWER</h3><p class="price">650</p>
     </div>
     <div class="product" onclick="showDetail('Luxilon Alu POWER Rough', '粗糙線面增加摩擦時間，提供絕佳擊球反饋與控制。')">
       <div class="badge control">精準控制</div><div class="badge gauge">1.25mm</div>
-      <img src="apr.jpg"><h3>Luxilon Alu POWER Rough</h3><p class="price">650</p>
+      <img src="apr.jpg" alt="林口網球穿線 Luxilon Alu POWER Rough 網球線"><h3>Luxilon Alu POWER Rough</h3><p class="price">650</p>
     </div>
     <div class="product" onclick="showDetail('Yonex Poly Tour Spin', '五角形斷面設計，擁有極佳上旋能力與耐用度。')">
       <div class="badge spin">強力上旋</div><div class="badge gauge">1.25mm</div>
-      <img src="ypts.jpg"><h3>Yonex Poly Tour Spin</h3><p class="price">500</p>
+      <img src="ypts.jpg" alt="林口網球穿線 Yonex Poly Tour Spin 網球線"><h3>Yonex Poly Tour Spin</h3><p class="price">500</p>
     </div>
     <div class="product" onclick="showDetail('Yonex Poly Tour Spin G', '注入矽油顆粒，強硬手感中帶有強大的控制與回彈。')">
       <div class="badge control">精準控制</div><div class="badge gauge">1.25mm</div>
-      <img src="yptsg.jpg"><h3>Yonex Poly Tour Spin G</h3><p class="price">500</p>
+      <img src="yptsg.jpg" alt="林口網球穿線 Yonex Poly Tour Spin G 網球線"><h3>Yonex Poly Tour Spin G</h3><p class="price">500</p>
     </div>
     <div class="product" onclick="showDetail('Babolat XCEL (軟線)', '仿羊腸線結構，極高舒適性，適合手肘敏感、追求細膩手感的球友。')">
       <div class="badge comfort">完美手感</div><div class="badge gauge">1.3mm</div>
-      <img src="xcel.jpg"><h3>Babolat XCEL (軟線)</h3><p class="price">550</p>
+      <img src="xcel.jpg" alt="林口網球穿線 Babolat XCEL 軟線"><h3>Babolat XCEL (軟線)</h3><p class="price">550</p>
     </div>
   </div>
 </section>
@@ -203,22 +241,22 @@
   <div class="container">
     <div class="product" onclick="showDetail('Yonex BG-65', '最受歡迎的耐用線，適合追求CP值與耐用度的球友。')">
       <div class="badge badminton-tag">高耐用度</div><div class="badge gauge">0.70mm</div>
-      <img src="bg65.jpg"><h3>Yonex BG-65</h3><p class="price">350</p>
+      <img src="bg65.jpg" alt="林口羽球穿線 Yonex BG-65 羽球線"><h3>Yonex BG-65</h3><p class="price">350</p>
     </div>
     <div class="product" onclick="showDetail('Yonex BG-80', '硬感十足，彈性優異，是強力殺球型球員的首選。')">
       <div class="badge badminton-tag">強力攻擊</div><div class="badge gauge">0.68mm</div>
-      <img src="bg80.jpg"><h3>Yonex BG-80</h3><p class="price">400</p>
+      <img src="bg80.jpg" alt="林口羽球穿線 Yonex BG-80 羽球線"><h3>Yonex BG-80</h3><p class="price">400</p>
     </div>
     <div class="product" onclick="showDetail('Yonex BG-66UM', '極細線徑帶來頂級回彈感，聲音清脆，職業選手愛用。')">
       <div class="badge badminton-tag">極致彈力</div><div class="badge gauge">0.65mm</div>
-      <img src="bg66um.jpg"><h3>Yonex BG-66 Ultimax</h3><p class="price">400</p>
+      <img src="bg66um.jpg" alt="林口羽球穿線 Yonex BG-66 Ultimax 羽球線"><h3>Yonex BG-66 Ultimax</h3><p class="price">400</p>
     </div>
   </div>
 </section>
 
 <section id="service-section" class="price-table-section">
   <h2 style="text-align: center; color: var(--primary-color);">穿線工資與服務</h2>
-   <p style="text-align: center; color: #e74c3c; font-weight: bold; margin-bottom: 20px;">
+  <p style="text-align: center; color: #e74c3c; font-weight: bold; margin-bottom: 20px;">
     💡 店內選購線材，售價均已包含專業電腦穿線工資；自備線請參考下方收費
   </p>
 
@@ -236,11 +274,11 @@
 
 <section id="machine-intro" class="machine-section">
   <div class="machine-image">
-    <img src="baiardo.jpg" alt="Wilson Baiardo 穿線機" loading="lazy">
+    <img src="baiardo.jpg" alt="林口專業穿線 Wilson Baiardo 電子穿線機" loading="lazy">
   </div>
   <div class="machine-content">
     <h2>世界級設備：Wilson Baiardo</h2>
-    <p>為了給球友最精準的穿線品質，我們引進了 <strong>Wilson Baiardo</strong> 電子穿線機。這台機器被譽為「穿線機中的勞斯萊斯」，也是美網、澳網等大滿貫賽事指定機台。</p>
+    <p>為了給林口地區球友最精準的穿線品質，我們引進了 <strong>Wilson Baiardo</strong> 電子穿線機。這台機器被譽為「穿線機中的勞斯萊斯」，也是美網、澳網等大滿貫賽事指定機台。</p>
     <ul class="feature-list">
       <li><strong>精準電子拉力：</strong>消除手動誤差，提供極穩定的張力。</li>
       <li><strong>球拍保護技術：</strong>專利六點固定系統，穿線不傷框、不變形。</li>
@@ -249,10 +287,10 @@
   </div>
 </section>
 
-  <!-- === KEN 網球陪打與手感調校服務 === -->
+<!-- === KEN 網球陪打與手感調校服務 === -->
 <section id="sparring-section" class="price-table-section" style="margin-top: 40px;">
   <h2 style="text-align: center; color: var(--primary-color); margin-bottom: 5px;">
-    🎾 網球陪打與實戰演練服務
+    🎾 林口網球陪打與實戰演練服務
   </h2>
   <p style="text-align: center; color: #666; font-size: 0.95rem; margin-bottom: 25px;">
     由大專選手親自陪練！不論是基礎穩定度、實戰控球或高強度對抗皆可預約。
@@ -316,13 +354,13 @@
 
   </div>
 
-<!-- 照片展示區 -->
-<div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-bottom: 25px;">
-  <div style="flex: 1; min-width: 280px; max-width: 450px; text-align: center;">
-    <img src="my-photo.jpg" alt="謝侑廷 網球對打實況" loading="lazy" style="width: 100%; height: 260px; object-fit: cover; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.08);">
-    <p style="font-size: 0.85rem; color: #777; margin-top: 8px;">謝侑廷 實戰對打與拉球練習</p>
+  <!-- 照片展示區 -->
+  <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-bottom: 25px;">
+    <div style="flex: 1; min-width: 280px; max-width: 450px; text-align: center;">
+      <img src="my-photo.jpg" alt="謝侑廷 林口網球對打實況" loading="lazy" style="width: 100%; height: 260px; object-fit: cover; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.08);">
+      <p style="font-size: 0.85rem; color: #777; margin-top: 8px;">謝侑廷 實戰對打與拉球練習</p>
+    </div>
   </div>
-</div>
 
   <!-- 收費表格 -->
   <table class="price-table">
@@ -348,8 +386,30 @@
   </div>
 </section>
 
-<section id="contact-section" class="contact-info" style="text-align: center; padding: 80px 20px; background: #fff;">
-  <h2 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 10px; font-weight: bold;">聯絡 KEN 預約穿線</h2>
+<!-- === 穿線常見問題 FAQ (提升在地搜尋文字豐富度) === -->
+<section id="faq-section" class="price-table-section">
+  <h2 style="text-align: center; color: var(--primary-color); margin-bottom: 20px;">
+    林口網羽球穿線常見問題 (FAQ)
+  </h2>
+  
+  <div class="faq-item">
+    <h3>Q1：林口穿線工作室如何交拍與取拍？</h3>
+    <p>工作室位於新北市林口區文化二路一段 456-588 號（台北藝術家社區）。為確保每位球友的服務品質與節省等待時間，交拍與取拍皆採<strong>提前 LINE 私訊預約制</strong>（LINE ID：0910323450）。</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Q2：網球線不知道怎麼選，或是不知道要穿幾磅怎麼辦？</h3>
+    <p>預約時可以告訴我們您目前的球拍型號、打球頻率與偏好的手感（例如：追求上旋咬球、擊球爆發力或保護手肘的舒適軟線），我們會依照您的打法推薦合適的線材（如 Solinco Hyper-G、Yonex Poly Tour Pro、Babolat XCEL 等）並提供客製化子母線磅數建議。</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Q3：穿線需要多久時間？臨時比賽有急件穿線嗎？</h3>
+    <p>一般預約穿線通常可於 1 至 2 天內完成取拍；若您臨時有比賽或練球需求，我們也提供<strong>林口急件穿線服務（2 小時快速取件，工資另加 NT$ 100）</strong>，請務必先透過 LINE 確認當日機台排程。</p>
+  </div>
+</section>
+
+<section id="contact-section" class="contact-info">
+  <h2 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 10px; font-weight: bold;">聯絡 KEN 預約林口穿線</h2>
   
   <div class="title-divider" style="width: 200px; height: 4px; background: var(--primary-color); margin: 20px auto 35px auto; border-radius: 2px;"></div>
   
@@ -358,7 +418,7 @@
     <p style="font-size: 1.3rem; margin: 15px 0; color: #333;">
       <strong>LINE:</strong> <span style="color: #00B900;">0910323450</span> 
       <span style="margin: 0 15px; color: #ccc;">|</span> 
-      <strong>電話:</strong> 0910323450
+      <strong>電話:</strong> <a href="tel:0910323450" style="color: inherit; text-decoration: none;">0910323450</a>
     </p>
 
     <!-- 移到下方的 地址 (KEN) -->
@@ -403,7 +463,7 @@
 </div>
 
 <footer>
-  © 2025 KEN's Workshop | 林口 Wilson Baiardo 專業電子穿線
+  © 2026 KEN's Workshop | 新北林口網球穿線・羽球穿線・Wilson Baiardo 專業電子穿線
 </footer>
 
 <script>
@@ -413,7 +473,6 @@
     document.getElementById('detailModal').style.display = 'flex';
   }
   function closeModal() { document.getElementById('detailModal').style.display = 'none'; }
-  // 支援 ESC 鍵關閉
   window.onkeydown = function(e) { if (e.key === "Escape") closeModal(); };
 </script>
 
